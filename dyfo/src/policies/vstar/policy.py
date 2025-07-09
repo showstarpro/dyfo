@@ -5,15 +5,14 @@ import base64
 import io
 from PIL import Image
 
-
 class QuestionSample(ABC):
     def __init__(self, row, args, round_idx=0):
         self.row = row
         self.args = args
         self.round_idx = round_idx
         self.image = row['image'] # base64
-        self.options = get_options(row, ['A', 'B', 'C', 'D'])
-        self.cur_option_char = ['A', 'B', 'C', 'D'][:len(self.options)]
+        self.options = get_options(row, ['A', 'B', 'C', 'D', 'E'])
+        self.cur_option_char = ['A', 'B', 'C', 'D', 'E'][:len(self.options)]
         # Get clients and models list
         self.clients, self.models = get_openai_clients_and_models(self.args.model_path)
         # Counter for round-robin calls

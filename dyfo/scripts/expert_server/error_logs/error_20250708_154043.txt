@@ -1,0 +1,11 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.
+Question: What is the value of f(0)?
+Choices:
+(A) -1
+(B) 0
+(C) 1
+(D) 10

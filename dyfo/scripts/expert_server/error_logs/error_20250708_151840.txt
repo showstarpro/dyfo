@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: Which object is taller, the tree or the building?.
+1: 

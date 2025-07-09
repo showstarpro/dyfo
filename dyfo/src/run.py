@@ -53,6 +53,7 @@ async def eval_model(args):
     # Process samples using coroutines
     results = []
     tasks = [process_sample(sample) for sample in samples]
+    ### need to record the time cost
     for coro in tqdm(asyncio.as_completed(tasks), total=len(tasks), desc="Processing samples"):
         result = await coro
         results.append(result)

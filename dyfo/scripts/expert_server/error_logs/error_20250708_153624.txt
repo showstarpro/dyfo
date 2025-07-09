@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: The area of which figure can be calculated using the formula in this picture?

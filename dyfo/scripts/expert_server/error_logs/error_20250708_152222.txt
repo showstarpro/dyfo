@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Which object can be found in the center of the image?

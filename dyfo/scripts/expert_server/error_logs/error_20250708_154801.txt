@@ -1,0 +1,6 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Which solution has higher concentration of yellow particles
+2: What do these calcifications represent? <image 1>

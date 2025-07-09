@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Think about the magnetic force between the magnets in each pair. Which of the following statements is true?

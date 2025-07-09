@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Look at the models of molecules below. Select the elementary substance.

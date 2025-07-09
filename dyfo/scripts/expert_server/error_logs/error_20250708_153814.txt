@@ -1,0 +1,6 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: What is the position of the person playing an instrument in the image?
+2: amplitude, phasor voltage, circuit, v

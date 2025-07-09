@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: employees, health care benefits, policy changes, bloomington consulting, human resources, head, table, rate of change, 2014, 2015, employees per year

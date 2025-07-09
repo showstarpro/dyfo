@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: many colors, eyes, depicted animals.
+1: 

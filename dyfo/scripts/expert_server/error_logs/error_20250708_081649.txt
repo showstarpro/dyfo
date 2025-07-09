@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Compare the average kinetic energies of the particles in each sample. Which sample has the higher temperature?

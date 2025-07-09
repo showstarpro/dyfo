@@ -1,0 +1,11 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.
+Question: Some friends played a trivia game and recorded their scores. What is the mode of the numbers?'
+Choices:
+(A) 1
+(B) 2
+(C) 6
+(D) 4

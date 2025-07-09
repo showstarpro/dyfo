@@ -1,0 +1,11 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.
+Question: Subtract all large gray things. Subtract all small brown metallic balls. How many objects are left?
+Choices:
+(A) 0
+(B) 2
+(C) 1
+(D) 3

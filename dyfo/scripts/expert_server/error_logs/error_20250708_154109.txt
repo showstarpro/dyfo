@@ -1,0 +1,11 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.
+Question: In how many years, is the under-5 male mortality rate greater than the average under-5 male mortality rate taken over all years ?
+Choices:
+(A) 0
+(B) 1
+(C) 2
+(D) 3

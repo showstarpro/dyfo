@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: x, 2, greatest integer, fig. 6-1

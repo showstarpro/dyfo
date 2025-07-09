@@ -28,13 +28,17 @@ class PredictionResponse(BaseModel):
 
 class BatchProcessor:
     def __init__(self, max_batch_size: int = 8, max_queue_size: int = 100):
-        self.model = LangSAM()
+        self.model = LangSAM(ckpt_path='/lpai/sam2.1_hiera_small.pt')
+        print("load LangSAM pth")
         self.max_batch_size = max_batch_size
         self.max_queue_size = max_queue_size
+        print("batch and queue")
         self.request_queue = asyncio.Queue(maxsize=max_queue_size)
+        print("Init: queue initialized")
         self.processing = False
         self.start_time = time.time()
         self.port = args.port
+        print("BatchProcessor init!!!")
 
     async def _print_queue_stats(self):
         while True:
@@ -142,6 +146,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("--port", type=int, default=8000, help="Service port")
 parser.add_argument("--max_batch_size", type=int, default=8, help="Max batch size")
 args = parser.parse_args()
+print(args)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -151,12 +156,14 @@ async def lifespan(app: FastAPI):
     yield
     # Shutdown
     stats_task.cancel()
-
+print("start!")
 app = FastAPI(lifespan=lifespan)
+print(app)
 processor = BatchProcessor(
     max_batch_size=args.max_batch_size,
     max_queue_size=10000  # set max queue length
 )
+print("okkk!!!!!")
 
 @app.post("/predict", response_model=PredictionResponse)
 async def predict(request: ImageRequest):
@@ -177,3 +184,4 @@ async def predict(request: ImageRequest):
 if __name__ == "__main__":
     # args are executed in the above
     uvicorn.run("model_service:app", host="0.0.0.0", port=args.port, limit_concurrency=10000, backlog=10000, log_level="debug")
+    print("running")

@@ -1,0 +1,6 @@
+Error: string index out of range
+
+Texts:
+0: where is the cat?.
+1: 
+2: Which image shows the highest sharpness?

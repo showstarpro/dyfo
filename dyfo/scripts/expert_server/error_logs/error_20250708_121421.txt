@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: ab, cd, p, light source, shadow, crossbar, distance between ab and cd, point p and cd, ab ∥ cd, ab = 2.0, cd

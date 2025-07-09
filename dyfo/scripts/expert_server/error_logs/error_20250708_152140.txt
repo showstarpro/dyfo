@@ -1,0 +1,6 @@
+Error: string index out of range
+
+Texts:
+0: color, color, color, color, color, color, color.
+1: pointed, kinds.
+2: 

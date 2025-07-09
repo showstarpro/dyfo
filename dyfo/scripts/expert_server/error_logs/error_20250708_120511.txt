@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: What is the predominant color of the drum detected in the image?

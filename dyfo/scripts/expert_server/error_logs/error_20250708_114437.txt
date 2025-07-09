@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer question and provide correct option letter, e.g., , B, C, D, at end. Question: At Bloomington Consulting, head of human resources examined number of employees with health care benefits varied in response to policy changes. According to table, was rate of change between 2014 and 2015 (Unit: employees per year) Choices: () -1 (B) 1 (C) 0 (D) -2

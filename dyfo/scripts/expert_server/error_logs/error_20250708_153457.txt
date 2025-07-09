@@ -1,0 +1,7 @@
+Error: string index out of range
+
+Texts:
+0: icl.
+1: 
+2: Which country is highlighted?
+3: is this place crowded?

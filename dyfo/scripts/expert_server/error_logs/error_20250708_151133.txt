@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: If C is Metamorphic Rock and H is Magma and Lava, what would you expect K to be?

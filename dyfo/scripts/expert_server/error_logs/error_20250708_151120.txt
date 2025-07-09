@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: In the scene, where is the phone located?

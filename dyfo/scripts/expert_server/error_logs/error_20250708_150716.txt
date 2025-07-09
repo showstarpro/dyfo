@@ -1,0 +1,11 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Hint: Please answer the question and provide the correct option letter, e.g., A, B, C, D, at the end.
+Question: Subtract all brown matte cylinders. Subtract all big purple matte things. How many objects are left?
+Choices:
+(A) 1
+(B) 5
+(C) 9
+(D) 7

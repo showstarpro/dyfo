@@ -1,0 +1,6 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: Which emotion is being depicted in this image?
+2: which image is more colorful?

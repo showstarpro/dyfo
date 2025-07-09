@@ -1,0 +1,15 @@
+Error: string index out of range
+
+Texts:
+0: Which special day associated with this poster.
+1: primary focus of.
+2: 
+3: thuy dau, ngoc bui, sam su, and lan voung, lucky, survey, long customers, checkout line, time in line, table 6.1, real data, minutes, determine cum
+4: in given diagram, represent
+5: Hint: Please answer question and provide correct option letter, e.g., , B, C, D, at end. Question: Do you see figures inside these boxes They form pattern. Choose figure in answer row below that continues pattern. Choices: () 0 (B) 1 (C) 2 (D) 4
+6: name of colony shown
+7: power dissipated, current i, component that obeys ohm's law
+8: unemployed, high school graduates, workers without high school diploma, difference, level of education, five-month period, organized, number of unemployed, 
+9: gulls, disappeared, organism, herring, kril, anchovy, phytoplankton
+10: name of colony shown
+11: piece of rubber, rectangular, subjected to deformation, shown by dashed lines, average normal strain, along side ad

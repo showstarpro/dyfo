@@ -102,7 +102,11 @@ class MCTSQuestionSample(BaseQuestionSample):
             # Filter objects
             filtered_objects = []
             for obj in objects:
-                obj = obj.strip().lower()
+                # obj = obj.strip().lower()
+                if hasattr(obj, 'strip'):
+                    obj = obj.strip().lower()
+                else:
+                    obj = str(obj).lower()
                 if obj in question.lower():
                     filtered_objects.append(obj)
                     

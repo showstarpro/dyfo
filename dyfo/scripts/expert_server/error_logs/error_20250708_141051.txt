@@ -1,0 +1,5 @@
+Error: string index out of range
+
+Texts:
+0: 
+1: What is the expected ratio of offspring with a normal-sized body to offspring with a dwarf body? Choose the most likely ratio.
