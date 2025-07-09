@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Which is a full grown plant?

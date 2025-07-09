@@ -1,6 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: How many pillows can be seen in the bedroom?
-2: which image is more colorful?

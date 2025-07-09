@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: What is the focus of the image?

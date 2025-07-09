@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: can, lamar, jackson, trade, to, each, get, they, want

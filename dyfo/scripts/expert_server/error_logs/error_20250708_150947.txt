@@ -1,6 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: cage-like object.
-1: 
-2: Which one correct caption of this

@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Consider the molecule in blue bound to a binding site. Identify the binding interactions taking place at ii shown in red. <image 1>

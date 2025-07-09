@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Where is the woman located in the picture?.
-1: 

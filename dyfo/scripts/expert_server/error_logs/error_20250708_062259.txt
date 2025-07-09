@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Select the organism in the same species as the Indian rock python.

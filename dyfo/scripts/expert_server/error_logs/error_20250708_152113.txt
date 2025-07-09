@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Who wearing black pants.
-1: 

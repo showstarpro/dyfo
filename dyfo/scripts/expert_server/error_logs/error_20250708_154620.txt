@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: What color is the building in the foreground?.
-1: 

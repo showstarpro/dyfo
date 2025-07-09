@@ -1,6 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: What direction is China in Kyrgyzstan?.
-1: 
-2: ruler, line
