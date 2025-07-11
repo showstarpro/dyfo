@@ -142,7 +142,7 @@ class MCTSQuestionSample(BaseQuestionSample):
             port = random.choice(self.expert_ports)
             
             expert_url = self.expert_base_url.format(port)
-            timeout = aiohttp.ClientTimeout(total=10000)
+            timeout = aiohttp.ClientTimeout(total=30000)
             async with aiohttp.ClientSession(timeout=timeout) as session:
                 async with session.post(
                     expert_url,
@@ -450,70 +450,54 @@ class MCTSQuestionSample(BaseQuestionSample):
             all_nodes.append(node)
             nodes_to_visit.extend(node.children.values())
             
-        # Generate final question
-        final_qs = ''
+        # Generate final question for open-ended question
+        # final_qs = ''
         # if not is_none(self.row['hint']):
         #     final_qs += self.row['hint'] + '\n'
-        final_qs += self.row['question']
-        
-        # for option_char, option in zip(self.cur_option_char, self.options):
-        #     final_qs += '\n' + option_char + '. ' + option
+        final_qs = self.row['question']
+
+        # For open-ended question, no options to append
+        # (no need to loop through options)
 
         # if self.args.single_pred_prompt:
         #     if self.args.lang == 'cn':
-        #         final_qs += '\n' + "请直接回答选项字母。"
+        #         final_qs += '\n' + "请直接回答问题。"
         #     else:
-        #         final_qs += '\n' + "Answer with the option's letter from the given choices directly."
-            
-        # Generate answer for each node
-        answers_dict = defaultdict(float)
+        #         final_qs += '\n' + "Answer the question using a single word or phrase."
+
+        # Generate answer for each node (for open-ended question)
         answers = []
         for node in all_nodes:
             answer = await self.generate(final_qs, node.state['image'])
-            # Use leaf_reward as weight
-            reward = node.leaf_reward if node.leaf_reward is not None else 0
-            norm_ans = normalize_answer(answer)
-            answers_dict[norm_ans] += reward
-            
-            # # Extract option letter from answer
-            # for letter in ['A', 'B', 'C', 'D']:
-            #     if letter in answer:
-            #         answers.append((letter, node.leaf_reward))  # Use leaf reward as weight
-            #         break
-            # else:
-            #     answers.append(('A', node.leaf_reward))  # If no valid option found, default to A with leaf reward
-                
+
+            # Check if answer is valid
+            weight = node.leaf_reward if node.leaf_reward is not None else 0
+            if answer.strip() == '' or 'unanswerable' in answer.lower():
+                answers.append(('Unanswerable', weight))  # If no valid answer found
+            else:
+                answers.append((answer.strip(), weight))  # Add the generated answer
+
         # Find node with highest value/visits
         best_node = max(all_nodes, key=lambda x: (x.leaf_reward, all_nodes.index(x)))
 
-        final_answer = max(answers_dict.items(), key=lambda x: x[1])[0]
+        if self.use_ensemble:
+            # Weighted voting for final answer
+            from collections import defaultdict
+            vote_result = defaultdict(float)
+            for answer, weight in answers:
+                vote_result[answer] += weight
 
-        # if self.use_ensemble:
-        #     # Weighted voting for final answer
-        #     # from collections import defaultdict
-        #     vote_result = defaultdict(float)
-        #     for answer, weight in answers:
-        #         vote_result[answer] += weight
-                
-        #     # Check if all weights are zero
-        #     if all(weight == 0 for weight in vote_result.values()):
-        #         # Regenerate answer using original image
-        #         answer = await self.generate(final_qs, self.image)
-        #         # Extract option letter from answer
-        #         for letter in ['A', 'B', 'C', 'D']:
-        #             if letter in answer:
-        #                 final_answer = letter
-        #                 break
-        #         else:
-        #             final_answer = 'A'  # If no valid option found, default to A
-        #     else:
-        #         final_answer = max(vote_result, key=vote_result.get)
-        # else:
-        #     # Use best_node's answer
-        #     final_answer = max(answers, key=lambda x: x[1])[0]
-        
-        return final_answer, final_qs, next(reversed(answers_dict)), best_node.state['image'], best_node, self.root
+            # Check if all weights are zero or if 'Unanswerable' is prevalent
+            if all(weight == 0 for weight in vote_result.values()) :
+                final_answer = await self.generate(final_qs, self.image)
+                final_answer = 'unanswerable' if 'unanswerable' in final_answer.lower() else final_answer  # If no valid answer found
+            else:
+                final_answer = max(vote_result, key=vote_result.get)
+        else:
+            # For open-ended questions, we directly pick the answer with the highest leaf reward
+            final_answer = max(answers, key=lambda x: x[1])[0]
 
+        return final_answer, final_qs, answers[-1][0], best_node.state['image'], best_node, self.root
     def serialize_tree(self, node):
         """Serialize tree structure for saving to jsonl"""
         node_info = {
