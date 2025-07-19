@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: In what relative position are the men playing the guitars on stage?

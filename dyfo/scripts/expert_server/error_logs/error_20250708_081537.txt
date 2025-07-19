@@ -1,6 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Is the following statement about our solar system true or false?
-The volume of Neptune is less than 75% of the volume of Uranus.

@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Hint: Please answer question and provide correct option letter, e.g., , B, C, D, at end. Question: many years have value less than 10% Choices: () 0 (B) 1 (C) 2 (D) 5

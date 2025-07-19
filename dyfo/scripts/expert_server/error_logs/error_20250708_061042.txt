@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Which of these continents does the equator intersect?.
-1: 

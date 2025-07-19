@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: What is the probability that a sheep produced by this cross will be homozygous dominant for the wool color gene?

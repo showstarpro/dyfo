@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Can you identify season in which picture was taken.
-1: 

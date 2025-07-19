@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Shrimp and _________ are a consumer of both algae and pondweed.

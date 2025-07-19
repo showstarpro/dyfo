@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: What type of ball is being held by the player?.
-1: 

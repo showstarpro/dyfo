@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Which object is located in the center of the image?.
-1: 

@@ -1,6 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Which mood does this image convey?
-2: Which is the end result of the process of growth?

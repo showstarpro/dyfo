@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: 16, 2, 16, 3, 32, 16, 5

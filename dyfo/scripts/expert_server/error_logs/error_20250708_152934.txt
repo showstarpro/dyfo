@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: What is the color of the writing in the image?.
-1: 

@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: In this experiment, which were part of a control group?.
-1: 

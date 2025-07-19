@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: This picture shows homework for Anna every weekday. Can you tell me what should Anna do on Tuesday?

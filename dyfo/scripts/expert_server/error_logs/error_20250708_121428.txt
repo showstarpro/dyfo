@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: In the diagram shown above, What is the next stage after the fruit releases seeds?

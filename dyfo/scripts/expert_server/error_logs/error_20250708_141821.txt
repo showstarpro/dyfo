@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Which property do these three objects have in common

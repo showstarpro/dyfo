@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: Which of the following could Lamar's test show?.
-1: 

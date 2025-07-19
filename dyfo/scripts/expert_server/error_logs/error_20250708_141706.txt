@@ -1,5 +1,0 @@
-Error: string index out of range
-
-Texts:
-0: 
-1: Which statement is true about the average monthly precipitation in Charlotte?
